@@ -3,8 +3,7 @@ import "./updateuser.css";
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import axios from "axios";
 import toast from "react-hot-toast";
-
-const API_BASE_URL = "https://trial-fullstack-backend.onrender.com";
+import { API_BASE_URL } from '../api';
 
 const UpdateUser = () => {
     const users = {
